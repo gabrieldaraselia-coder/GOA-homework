@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap');
+
+
+body {
+    font-family: "Josefin Sans", sans-serif;
+    background-color: #fafafa;
+    color: #484b6a;
+    height: 100vh;
+    background-image: url(./photo/bg-desktop-light.jpg);
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: contain;
+}
+
+.bg-img {
+    width: 1440px;
+    height: 300px;
+}
+
+.main-container {
+    width: 540px;
+
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.header-top h1 {
+    color: white;
+    font-size: 36px;
+}
+
+.input-box {
+    background-color: white;
+    padding: 18px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.input-box input {
+    border: none;
+    width: 100%;
+    font-size: 16px;
+    color: #484b6a;
+}
+
+.circle {
+    width: 22px;
+    height: 22px;
+    border: 1px solid #d2d3db;
+    border-radius: 50%;
+    margin-right: 18px;
+}
+
+.circle.checked {
+    background-color: #8c52ff;
+    border-radius: 50%;
+    border: none;
+    color: white;
+    font-size: 12px;
+    text-align: center;
+}
+
+.todo-list {
+    background-color: white;
+    border-radius: 6px;
+}
+
+.todo-item {
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+}
+
+.todo-item.completed p {
+    text-decoration: line-through;
+    color: #d2d3db;
+}
+
+.relative-item {
+    position: relative;
+}
+
+.todo-footer {
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #9394a5;
+}
+
+.filters {
+    display: flex;
+}
+
+.filters p {
+    margin: 8px;
+}
+
+.filters .active-filter {
+    color: #3a7bfd;
+}
+
+
+.drag-text {
+    text-align: center;
+    margin-top: 45px;
+    font-size: 13px;
+    color: #9394a5;
+}
