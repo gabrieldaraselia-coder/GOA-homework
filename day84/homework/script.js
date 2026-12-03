@@ -47,7 +47,17 @@ showPasswordCheckbox.addEventListener("change", function() {
 // ?
 
 // შექმენი Checkbox და პარაგრაფი; Checkbox-ის მონიშვნისას პარაგრაფი დაიმალოს, მოხსნისას ისევ გამოჩნდეს.
-// ?
+const hidep = document.getElementById("p1")
+const hideparagraph = document.getElementById("hideparagraph")
+
+hideparagraph.addEventListener("change", function() {
+    if (hideparagraph.checked) {
+        hidep.style.display = "none"
+    }
+    else{
+        hidep.style.display = "block"
+    }
+})
 
 // ქულების არჩევა შექმენი select, სადაც იქნება ქულები 1-დან 10-მდე. არჩევის შეცვლისას პარაგრაფში გამოიტანე: შენი შეფასებაა: 8.
 // ?
